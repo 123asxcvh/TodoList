@@ -1,0 +1,52 @@
+{
+  "test_settings": {
+    "timeout_seconds": 300,
+    "retry_attempts": 3,
+    "cleanup_after_test": true,
+    "log_level": "INFO"
+  },
+  "api_settings": {
+    "base_url": "http://localhost:8001",
+    "timeout": 10,
+    "max_retries": 2
+  },
+  "test_users": {
+    "default_user": "alexwood",
+    "functional_test_user": "test_user_functional",
+    "integration_test_user": "test_user_integration",
+    "api_test_user": "test_user_api",
+    "mem0_test_user": "test_user_mem0"
+  },
+  "test_data": {
+    "sample_task": {
+      "name": "测试任务",
+      "description": "这是一个测试任务",
+      "priority": "medium",
+      "due_date": "2025-11-20"
+    },
+    "sample_memory": {
+      "content": "这是一个测试记忆",
+      "category": "test",
+      "metadata": {
+        "type": "test",
+        "source": "automated_test"
+      }
+    }
+  },
+  "test_categories": {
+    "functional": [
+      "配置模块",
+      "工具模块",
+      "Mem0服务",
+      "任务管理器",
+      "AI聊天机器人",
+      "API端点"
+    ],
+    "integration": [
+      "任务与Mem0集成"
+    ]
+  },
+  "skip_tests": [],
+  "parallel_execution": false,
+  "generate_reports": true
+}
